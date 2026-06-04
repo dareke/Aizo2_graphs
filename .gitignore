@@ -1,0 +1,42 @@
+# ==========================================
+# Pliki binarne i wykonywalne (Artefakty kompilacji)
+# ==========================================
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+*.ilk
+
+# ==========================================
+# Foldery budowania (Build directories)
+# ==========================================
+build/
+cmake-build-debug/
+cmake-build-release/
+out/
+x64/
+Debug/
+Release/
+
+# Pliki generowane przez CMake bezpośrednio w głównym folderze
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+
+# ==========================================
+# Konfiguracje środowisk (IDE)
+# ==========================================
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+wyniki.csv
+dane.txt
+*.log
